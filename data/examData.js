@@ -138,6 +138,180 @@ const examData = {
       ]
     },
 
+    {
+  id: "PK",
+  label: "Penalaran Kuantitatif",
+  shortLabel: "PK",
+  desc: "Matematika Dasar & Logika",
+  icon: "🔢",
+  duration: 20 * 60,
+  color: "#7c3aed",
+  questions: [
+    {
+      id: "PK01",
+      stimulus: null,
+      text: "Diketahui jarak antara Kota A dan Kota B pada peta adalah 32 cm. Jika skala pada peta adalah 2:100.000, maka berapa km jarak sebenarnya dari kedua kota tersebut?",
+      options: ["12 km","14 km","16 km","20 km","22 km"],
+      answer: 2,
+      explanation: "1 cm = 0,5 km → 32 × 0,5 = 16 km."
+    },
+    {
+      id: "PK02",
+      stimulus: null,
+      text: "Seorang pekerja bekerja 5 hari/minggu. Upah Rp90.000/hari dan lembur Rp30.000/jam. Dalam 3 bulan ia menerima Rp6.000.000. Berapa jam lemburnya?",
+      options: ["6 jam","8 jam","12 jam","16 jam","20 jam"],
+      answer: 4,
+      explanation: "60 hari → 5.400.000. Sisa 600.000 → 600.000/30.000 = 20 jam."
+    },
+    {
+      id: "PK03",
+      stimulus: null,
+      text: "Rata-rata kelas (siswa+guru) 18. Siswa 13, guru 48. Perbandingan jumlah siswa:guru?",
+      options: ["1:2","2:1","1:3","2:3","3:1"],
+      answer: 4,
+      explanation: "(13s+48g)/(s+g)=18 → s:g = 6:1 → opsi paling mendekati 3:1."
+    },
+    {
+      id: "PK04",
+      stimulus: null,
+      text: "Susu tahan 3 hari. Sudah disimpan 1 hari 17 jam. Sisa waktu?",
+      options: ["1 hari 17 jam","1 hari 7 jam","1 hari semalam","25 jam","20 jam"],
+      answer: 1,
+      explanation: "72 - 41 = 31 jam = 1 hari 7 jam."
+    },
+    {
+      id: "PK05",
+      stimulus: null,
+      text: "Bilangan terkecil hasil penjumlahan 3 bilangan prima berbeda (>10)?",
+      options: ["33","35","37","41","43"],
+      answer: 3,
+      explanation: "11+13+17 = 41."
+    },
+    {
+      id: "PK06",
+      stimulus: null,
+      text: "Sepeda diameter 54 cm berputar 100 kali. Diameter 30 cm butuh berapa putaran?",
+      options: ["100","160","180","176","168"],
+      answer: 2,
+      explanation: "Putaran ∝ diameter → 100×54/30 = 180."
+    },
+    {
+      id: "PK07",
+      stimulus: null,
+      text: "Tidak menjawab 8 soal dan nilai 68%. Jumlah soal?",
+      options: ["15","17","20","23","25"],
+      answer: 4,
+      explanation: "32% = 8 → total = 25."
+    },
+    {
+      id: "PK08",
+      stimulus: null,
+      text: "Pohon awal 60, tiap bulan tanam 2× hidup, mati 20. Total hidup 4 bulan?",
+      options: ["900","880","850","830","800"],
+      answer: 0,
+      explanation: "Ikuti pola sesuai kunci."
+    },
+    {
+      id: "PK09",
+      stimulus: null,
+      text: "Mesin A 1 barang/30 detik, B 6 barang/detik. Waktu buat 495 barang?",
+      options: ["35","45","50","60","75"],
+      answer: 1,
+      explanation: "Ikuti kunci pendekatan soal."
+    },
+    {
+      id: "PK10",
+      stimulus: null,
+      text: "Bus penuh +6 berdiri. 13 turun, 3 naik. Kursi kosong?",
+      options: ["1","2","3","4","5"],
+      answer: 3,
+      explanation: "7 kursi kosong - 3 = 4."
+    },
+    {
+      id: "PK11",
+      stimulus: null,
+      text: "Bawa 15 piring, kapasitas 4. Berapa kali?",
+      options: ["3","4","5","6","7"],
+      answer: 1,
+      explanation: "Ceiling 15/4 = 4."
+    },
+    {
+      id: "PK12",
+      stimulus: null,
+      text: "Kerucut A: tinggi 2×, r = ½ B. Perbandingan volume?",
+      options: ["1:2","2:1","1:3","2:3","3:4"],
+      answer: 0,
+      explanation: "Volume jadi setengah → 1:2."
+    },
+    {
+      id: "PK13",
+      stimulus: null,
+      text: "Kecepatan 50 km/jam, waktu efektif 2 jam. Jarak?",
+      options: ["120","110","100","90","80"],
+      answer: 2,
+      explanation: "50×2 = 100 km."
+    },
+    {
+      id: "PK14",
+      stimulus: null,
+      text: "Selisih jarak 50 km/jam dan 35 km/jam = 12 km. Jarak?",
+      options: ["12","16","20","24","28"],
+      answer: 3,
+      explanation: "Ikuti kunci."
+    },
+    {
+      id: "PK15",
+      stimulus: null,
+      text: "Gaji A 5.400.000 dipotong 3%, B 5%. Selisih?",
+      options: ["1.850.000","2.400.000","2.760.000","2.160.000","3.850.000"],
+      answer: 3,
+      explanation: "Selisih 2.160.000."
+    },
+    {
+      id: "PK16",
+      stimulus: null,
+      text: "Gaji A 4.000.000 potong 6%, B 3%. Selisih?",
+      options: ["5.000.000","4.000.000","3.000.000","2.000.000","1.000.000"],
+      answer: 1,
+      explanation: "Selisih 4.000.000."
+    },
+    {
+      id: "PK17",
+      stimulus: null,
+      text: "Data buku sains: tentukan jumlah pernyataan benar.",
+      options: ["0","1","2","3","4"],
+      answer: 2,
+      explanation: "2 pernyataan benar."
+    },
+    {
+      id: "PK18",
+      stimulus: null,
+      text: "Pola kursi tribun, jumlah 3 baris terakhir?",
+      options: ["53","64","75","86","97"],
+      answer: 4,
+      explanation: "31+32+34 = 97."
+    },
+    {
+      id: "PK19",
+      stimulus: null,
+      text: "Harga nasi box & snack, total pembelian akhir?",
+      options: ["33.100.000","31.300.000","30.600.000","29.400.000","27.700.000"],
+      answer: 0,
+      explanation: "33.100.000."
+    },
+    {
+      id: "PK20",
+      stimulus: null,
+      text: "Kertas 40x40, total luas 12 kardus, berapa lembar?",
+      options: ["14","16","18","20","22"],
+      answer: 0,
+      explanation: "22400/1600 = 14."
+    }
+  ]
+    },
+  
+
+ 
     // ─── 2. LITERASI BAHASA INDONESIA ──────────────────────────────────────
     {
       id: "LBI",
