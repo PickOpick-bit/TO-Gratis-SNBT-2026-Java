@@ -1,0 +1,298 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── CSS Variables ── */
+:root {
+  --blue: #1d4ed8;
+  --blue-light: #3b82f6;
+  --blue-bg: #eff6ff;
+  --green: #16a34a;
+  --green-bg: #f0fdf4;
+  --red: #dc2626;
+  --red-bg: #fef2f2;
+  --yellow: #d97706;
+  --yellow-bg: #fffbeb;
+  --gray: #64748b;
+  --border: #e2e8f0;
+}
+
+/* ── Font ── */
+* {
+  font-family: var(--font-plus-jakarta), sans-serif;
+}
+
+/* ── Nav Buttons ── */
+.btn-nav {
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  border: 1.5px solid var(--border);
+  cursor: pointer;
+  transition: all 0.12s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8fafc;
+  color: #475569;
+}
+.btn-answered {
+  background: var(--blue);
+  color: #fff;
+  border-color: var(--blue);
+}
+.btn-ragu-state {
+  background: var(--yellow);
+  color: #fff;
+  border-color: var(--yellow);
+}
+.btn-current {
+  box-shadow: 0 0 0 2.5px var(--blue-light);
+  z-index: 1;
+  position: relative;
+}
+.btn-correct {
+  background: var(--green);
+  color: #fff;
+  border-color: var(--green);
+}
+.btn-wrong {
+  background: var(--red);
+  color: #fff;
+  border-color: var(--red);
+}
+
+/* ── Option Buttons ── */
+.opt {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  text-align: left;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  transition: all 0.12s;
+  background: #fff;
+  font-size: 0.93rem;
+  line-height: 1.55;
+  gap: 0.6rem;
+}
+.opt:hover {
+  border-color: var(--blue-light);
+  background: var(--blue-bg);
+}
+.opt.selected {
+  border-color: var(--blue);
+  background: var(--blue-bg);
+  color: #1e40af;
+  font-weight: 600;
+}
+.opt.correct {
+  border-color: var(--green);
+  background: var(--green-bg);
+  color: #166534;
+  font-weight: 600;
+}
+.opt.wrong {
+  border-color: var(--red);
+  background: var(--red-bg);
+  color: #991b1b;
+  font-weight: 600;
+}
+.opt.show-correct {
+  border-color: var(--green);
+  background: var(--green-bg);
+  color: #166534;
+}
+.opt-label {
+  font-weight: 700;
+  min-width: 1.4rem;
+  color: #94a3b8;
+}
+.opt.selected .opt-label {
+  color: var(--blue);
+}
+.opt.correct .opt-label,
+.opt.show-correct .opt-label {
+  color: var(--green);
+}
+.opt.wrong .opt-label {
+  color: var(--red);
+}
+
+/* ── Stimulus Box ── */
+.stimulus-box {
+  background: #f8fafc;
+  border-left: 3px solid var(--blue-light);
+  padding: 0.9rem 1rem;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.88rem;
+  line-height: 1.75;
+  color: #334155;
+}
+.stimulus-box p {
+  margin-bottom: 0.4rem;
+}
+
+/* ── Tables ── */
+.soal-tbl {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.85rem;
+  margin: 0.5rem 0;
+}
+.soal-tbl td,
+.soal-tbl th {
+  border: 1px solid #cbd5e1;
+  padding: 0.35rem 0.6rem;
+  text-align: center;
+}
+.soal-tbl th {
+  background: #f1f5f9;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ── Timer Bar ── */
+.timer-bar {
+  transition: width 0.8s linear;
+}
+
+/* ── Score ring ── */
+.score-ring {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 6px #fff, 0 0 0 10px var(--blue-bg);
+}
+.score-ring-inner {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Progress ── */
+.progress-bar {
+  height: 6px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--blue);
+  transition: width 0.3s;
+}
+
+/* ── Tabs ── */
+.tab {
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  color: #64748b;
+  transition: all 0.15s;
+}
+.tab.active {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+/* ── Intro card (tile style) ── */
+.subtest-card {
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 0.85rem 0.9rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: left;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  position: relative;
+  overflow: hidden;
+}
+.subtest-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--tile-color, #3b82f6);
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.subtest-card:hover {
+  border-color: var(--blue-light);
+  background: var(--blue-bg);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.1);
+}
+.subtest-card:hover::before {
+  opacity: 1;
+}
+.subtest-card.active {
+  border-color: var(--blue);
+  background: var(--blue-bg);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+.subtest-card.active::before {
+  opacity: 1;
+}
+
+/* ── Animations ── */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.fade-in {
+  animation: fadeIn 0.25s ease forwards;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 99px;
+}
+
+/* ── Responsive util ── */
+@media (max-width: 768px) {
+  .stimulus-panel-mobile {
+    display: none !important;
+  }
+  .question-panel-full {
+    width: 100% !important;
+  }
+  .nav-sidebar-mobile {
+    display: none;
+  }
+}
