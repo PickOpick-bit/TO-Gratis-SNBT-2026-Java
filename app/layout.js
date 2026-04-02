@@ -18,11 +18,14 @@ export const metadata = {
   description: 'Computer Based Test Simulasi UTBK SNBT 2026',
 }
 
+import { Analytics } from "@vercel/analytics/react"
+
 export default function RootLayout({ children }) {
   return (
     <html lang="id" className={plusJakartaSans.variable}>
       <body className="bg-slate-50 text-slate-800 min-h-screen">
         {children}
+        <Analytics />
       </body>
     </html>
   )
