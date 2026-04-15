@@ -3,6 +3,7 @@
 // Uses next/font/google for optimal font loading (no layout shift, no external requests).
 
 import { Plus_Jakarta_Sans } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 // Load Plus Jakarta Sans via next/font (self-hosted, no external Google request)
